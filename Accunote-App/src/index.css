@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Dark background for entire content section */
+.content-area {
+  background-color: #111827; /* Tailwind bg-gray-900 */
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: margin-left 0.3s ease;
+}
+
+/* Desktop: push content to the right of sidebar */
+@media (min-width: 769px) {
+  .content-area {
+    margin-left: 240px; /* sidebar width */
+  }
+}
+
+/* Mobile: full width with top navbar */
+@media (max-width: 768px) {
+  .content-area {
+    margin-left: 0;
+    padding-top: 60px; /* mobile top navbar */
+  }
+}
+
+/* Page wrapper for all pages */
+.page-wrapper {
+  width: 100%;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+/* Page title */
+.page-title {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Page content section (cards, tables, etc.) */
+.page-content {
+  width: 100%;
+  background-color: #1f2937;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .page-wrapper {
+    padding-top: 60px; /* for mobile top navbar */
+  }
+}

@@ -1,0 +1,68 @@
+.cards .MuiTypography-h4 {
+  font-family: 'Poppins', sans-serif !important;
+  margin-top: 10px;
+}
+
+.cards .MuiTypography-h5 {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 1.1rem !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.home-wrapper {
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 20px;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.dashboard-title {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cards .MuiCard-root {
+  flex: 1;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1f2937;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cards .MuiCard-root:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* Mobile Only Fix */
+@media (max-width: 768px) {
+  .home-wrapper {
+    margin-left: 0;   /* remove any leftover sidebar offset */
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .cards .MuiCard-root {
+    width: 100%;
+    height: 160px;
+  }
+}
